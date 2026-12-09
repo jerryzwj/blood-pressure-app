@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">简·血压记录</string>
+    <string name="widget_description">显示最近一次血压与心率</string>
+    <string name="shortcut_quick_record">记录血压</string>
+    <string name="shortcut_quick_record_long">快速记录一次血压</string>
+</resources>

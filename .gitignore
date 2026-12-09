@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+app/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# 崩溃/堆转储
+*.hprof
+
+# 签名
+*.jks
+*.keystore
+!debug.keystore

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 白色粗描边线性心形 -->
+    <path
+        android:pathData="M54,76 C54,76 30,62 30,45.5 C30,37.5 36.2,32 43.5,32 C48.6,32 52.4,34.8 54,38.2 C55.6,34.8 59.4,32 64.5,32 C71.8,32 78,37.5 78,45.5 C78,62 54,76 54,76 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 心电脉冲线 -->
+    <path
+        android:pathData="M41,53 H47.5 L51,44.5 L57,61.5 L60.2,53 H67"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

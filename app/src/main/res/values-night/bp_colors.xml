@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bp_window_background">#070C0B</color>
+
+    <!-- 桌面小部件（深色） -->
+    <color name="widget_surface">#121A18</color>
+    <color name="widget_border">#23302C</color>
+    <color name="widget_text">#E8F1ED</color>
+    <color name="widget_sub">#9DB3AC</color>
+    <color name="widget_dim">#7A918A</color>
+    <color name="widget_accent">#35DCA4</color>
+    <color name="widget_danger">#F2545B</color>
+</resources>
